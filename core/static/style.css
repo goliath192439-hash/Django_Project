@@ -1,0 +1,18 @@
+body {
+    background: #f5f7fb;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.card-img-top {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    object-fit: cover;
+    height: 220px;
+}
